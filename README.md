@@ -1,7 +1,12 @@
 # Homebrew tap
 
+Casks for Amplify Interactions apps.
+
 ```sh
-brew install --cask Mstormer/tap/docuria
+brew tap Mstormer/tap
+brew trust Mstormer/tap
+brew install --cask docuria
 ```
 
-Casks for Amplify Interactions apps. Docuria updates itself after install (Sparkle), so `brew upgrade` is optional.
+Recent Homebrew versions refuse to load casks from third-party taps until you trust the tap (`brew trust`).
+Docuria updates itself after install (Sparkle), so `brew upgrade` is optional.
