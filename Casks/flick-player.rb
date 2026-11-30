@@ -1,4 +1,4 @@
-cask "flick" do
+cask "flick-player" do
   version "0.2.9"
   sha256 "531aa4d049291618b2d5feae6f302330a96a49bcca78f774f1e124e283498609"
 
