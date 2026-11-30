@@ -5,7 +5,8 @@ Casks for Amplify Interactions apps.
 ```sh
 brew tap Mstormer/tap
 brew trust Mstormer/tap
-brew install --cask docuria
+brew install --cask docuria   # Docuria
+brew install --cask flick     # Flick, a fast video player
 ```
 
 Recent Homebrew versions refuse to load casks from third-party taps until you trust the tap (`brew trust`).
