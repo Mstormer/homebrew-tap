@@ -1,6 +1,6 @@
 cask "flick-player" do
-  version "0.2.11"
-  sha256 "2b554b35a5ed2b48bb77d2db3d6a36da647b02cff1204ea6aca0f670e05a00ab"
+  version "0.3.0"
+  sha256 "ab943ac45e929a0b4b19847f4127f8b8f5077b9acc823d5a6d18b07ac1ee8fe4"
 
   url "https://github.com/Mstormer/Flick/releases/download/v#{version}/Flick-#{version}.dmg"
   name "Flick"
