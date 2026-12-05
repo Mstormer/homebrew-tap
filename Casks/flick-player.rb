@@ -1,6 +1,6 @@
 cask "flick-player" do
-  version "0.3.1"
-  sha256 "98f2e305ebbc126e06fb342639a881c574db7b8b085f0990813272b6f6647506"
+  version "0.4.0"
+  sha256 "8c6aa28126c7a9802d296a194cff0301a0afa611e75f96cb5a9f3b497cdde2d7"
 
   url "https://github.com/Mstormer/Flick/releases/download/v#{version}/Flick-#{version}.dmg"
   name "Flick"
@@ -12,13 +12,14 @@ cask "flick-player" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Flick.app"
 
   zap trash: [
-    "~/Library/Preferences/com.amplifyinteractions.flick.plist",
     "~/Library/Caches/com.amplifyinteractions.flick",
+    "~/Library/Preferences/com.amplifyinteractions.flick.plist",
   ]
 end
