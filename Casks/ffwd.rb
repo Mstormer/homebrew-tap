@@ -1,8 +1,8 @@
 cask "ffwd" do
-  version "0.4.7"
-  sha256 "621ce86d1a14fcd9fb2871d3f1c7542ecf29b593ac2ea69484865ba8b641c0df"
+  version "0.4.8"
+  sha256 "f835347c74dd8bc54d733faaced55938ec2fdcf4788fdc0e23e26bd8e5c62c5e"
 
-  url "https://github.com/Mstormer/FFWD/releases/download/v#{version}/Flick-#{version}.dmg"
+  url "https://github.com/Mstormer/FFWD/releases/download/v#{version}/FFWD-#{version}.dmg"
   name "FFWD"
   desc "Fast video player"
   homepage "https://amplifyinteractions.com/ffwd/"
@@ -16,7 +16,7 @@ cask "ffwd" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "Flick.app"
+  app "FFWD.app"
 
   zap trash: [
     "~/Library/Caches/com.amplifyinteractions.ffwd",
