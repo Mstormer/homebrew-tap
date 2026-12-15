@@ -1,6 +1,6 @@
 cask "ffwd" do
-  version "0.5.3"
-  sha256 "664d847b836ab2298d0cba6e25cf9e78061c2b04783ac97a84cd7505cb7699fd"
+  version "0.5.4"
+  sha256 "ae16a49633cf8db3c2760bf4e1d367a2f4f915ab5a22b3dd1fd2dbc5496f4351"
 
   url "https://github.com/Mstormer/FFWD/releases/download/v#{version}/FFWD-#{version}.dmg"
   name "FFWD"
