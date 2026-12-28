@@ -1,6 +1,6 @@
 cask "docuria" do
-  version "0.9.3,189"
-  sha256 "c1bf2d021a9cc7b724323b5e8d8545706ec2b6ea258f758e596576e66986b724"
+  version "0.9.4,192"
+  sha256 "383914e6fcac19fd077415a4b7cb6627ec80e55269ec312711d72632622e2944"
 
   url "https://updates.docuria.app/Docuria-#{version.csv.first}-Build-#{version.csv.second}.dmg"
   name "Docuria"
